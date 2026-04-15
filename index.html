@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Wish for My Love</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <div id="particles-js"></div>
+    <div class="floating-hearts" id="floatingHearts"></div>
+    <div class="petals" id="petalsContainer"></div>
+    
+    
+    <div class="container">
+        <div class="progress-bar">
+            <div class="progress" id="progressBar"></div>
+        </div>
+
+        <!-- Step 1: Greeting -->
+        <div class="step" id="step1">
+            <h1>Happy Birthday, SHWET!</h1>
+            <p>You’re someone I truly value, and I’m always grateful to have a friend like you.</p>
+            <p>Are you ready to begin this special journey?</p>
+            <img src="https://down-yuantu.pngtree.com/element_our/20230309/bg/de2a6e5d3e457.png?e=1765045030&st=ZWQ2MTYzODM3NTUxMDhhNWUxNWI4NTRjYjkxMTc5NjA&n=%E2%80%94Pngtree%E2%80%94handsome+boy+chibi+character_9035260.png" style="height: 200px;width: 200px;" alt="">
+            <button class="btn" onclick="nextStep()">Open Your Gift</button>
+        </div>
+
+        <!-- Step 2: Name Input -->
+        <div class="step" id="step2">
+            <h2>Let's Make This Personal</h2>
+            <p>What's the name of the most hansome birthday boy in the world?</p>
+            <input type="text" class="name-input" id="nameInput" placeholder="Enter your name">
+            <button class="btn" onclick="saveName()">Continue</button>
+        </div>
+
+        <!-- Step 3: Heart Animation -->
+        <div class="step" id="step3">
+            <h2>For You, <span id="displayName">SHWET</span></h2>
+            <p>Click on the heart!</p>
+            <div class="heart" id="interactiveHeart" onclick="createHearts()"></div>
+            <div id="heartMessage" class="message-box">
+                <p>Every beat of my heart whispers your name, <span id="heartName">SHWET</span>.</p>
+            </div>
+            <button class="btn" onclick="nextStep()">Continue to Your Message</button>
+        </div>
+
+        <!-- Step 4: Birthday Message -->
+        <div class="step" id="step4">
+            <h2>My Special Message For You</h2>
+            <div class="photo-frame">
+                <!-- Replace with your image path -->
+                <img src="https://wallpapercave.com/wp/wp11465138.jpg.jpg" alt="Beautiful You">
+            </div>
+            <div id="typedMessage" class="message-box">
+                <p class="typing-effect" id="typingText"></p>
+            </div>
+            <button class="btn" onclick="nextStep()">Some History</button>
+        </div>
+
+        <!-- Step 5: Memory Lane -->
+        <div class="step" id="step5">
+            <h2>Our Best Memories Together</h2>
+            <p>These are moments I’ll always remember with a smile…</p>
+            <div class="memory-container">
+                <div class="polaroid">
+                    <img src="https://cdn.pixabay.com/photo/2021/10/28/11/52/kids-6749534_1280.jpg" alt="Memory 1">
+                    <div class="polaroid-caption">First Photo</div>
+                </div>
+                <div class="polaroid">
+                    <img src="\Make a 3d logo for environment monitoring website.jpg" alt="Memory 2">
+                    <div class="polaroid-caption">Second Photo</div>
+                </div>
+               
+            </div>
+            <button class="btn" onclick="nextStep()">Your Final Surprise</button>
+        </div>
+
+        <!-- Step 6: Final Wish -->
+        <div class="step" id="step6">
+            <h1>🎉 Happy Birthday, <span id="finalName">SHWET 💖</span>! 🎂</h1>
+        
+            <p>✨ May your day be filled with happiness, laughter, and lots of good vibes. ✨</p>
+            <p>🌟 You make life brighter just by being the wonderful friend you are. 🌌</p>
+        
+            <p>⏳ I can’t wait to meet and celebrate your special day together 🥰</p>
+        
+            <p>💌 With lots of respect and friendship, always… 💫</p>
+        
+            <div class="signature">Yours truly, </div>
+        
+            <div class="social-share">
+                <div class="social-icon" onclick="shareOnSocial('facebook')" title="Share on Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </div>
+                <div class="social-icon" onclick="shareOnSocial('twitter')" title="Share on Twitter">
+                    <i class="fab fa-twitter"></i>
+                </div>
+                <div class="social-icon" onclick="shareOnSocial('whatsapp')" title="Share on WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
